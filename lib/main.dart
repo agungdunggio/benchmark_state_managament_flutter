@@ -19,7 +19,7 @@ class MyApp extends ConsumerWidget {
     return MaterialApp.router(
       debugShowCheckedModeBanner: false,
       routerConfig: router,
-      title: 'Random Joke Generator',
+      title: 'Benchmark State Management',
     );
   }
 }
